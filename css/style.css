@@ -74,6 +74,7 @@ body {
     padding-bottom: 50px;
     text-align: center;
     color: white;
+    background-image: url('/images/image.png');
 }
 
 .hero-content h1 {
